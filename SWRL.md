@@ -15,3 +15,9 @@ Premieres constatations :
 - exemple: création de 3 exos, et indiquer la dépendence
 - exemple: avoir des notes pour chacun de ces exos, et voir ceux qui sont proposés
 - exemple: avoir des notes, calculer la moyenne, et en déduire la classification de l'étudiant
+
+# Dates
+
+- peux de builtins basés sur les dates sont implémentées dans pellet.
+  - une solution est de pousser dans la base de fait, des délais précalculés par java
+  - une autre solution est d'étendre les builtin (méthodes décrites ici https://semwebguy.wordpress.com/2011/01/04/how-to-extend-pellet2-2-2s-swrl-built-in-support-with-your-custom-built-in/ et là http://dior.ics.muni.cz/~makub/owl/#java)
