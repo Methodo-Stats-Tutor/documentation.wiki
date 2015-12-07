@@ -21,3 +21,8 @@ Premieres constatations :
 - peux de builtins basés sur les dates sont implémentées dans pellet.
   - une solution est de pousser dans la base de fait, des délais précalculés par java
   - une autre solution est d'étendre les builtin (méthodes décrites ici https://semwebguy.wordpress.com/2011/01/04/how-to-extend-pellet2-2-2s-swrl-built-in-support-with-your-custom-built-in/ et là http://dior.ics.muni.cz/~makub/owl/#java)
+
+# Jena VS Pellet
+
+- l'exemple https://github.com/Complexible/pellet/blob/master/examples/src/main/java/org/mindswap/pellet/examples/IncrementalConsistencyExample.java montre qu'il est plus efficace d'utiliser Pellet directement et non Jena interfacé (plus performant)
+- l'exemple https://github.com/Complexible/pellet/blob/master/examples/src/main/java/org/mindswap/pellet/examples/BnodeQueryExample.java montre que Pellet et ses DLquerys sont bien plus adaptées pour requéter le OWL que Jena arq. Ici on voit clairement le probleme des Bnodes qui est résolut par pellet
