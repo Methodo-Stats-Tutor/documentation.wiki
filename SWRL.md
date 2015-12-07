@@ -26,3 +26,4 @@ Premieres constatations :
 
 - l'exemple https://github.com/Complexible/pellet/blob/master/examples/src/main/java/org/mindswap/pellet/examples/IncrementalConsistencyExample.java montre qu'il est plus efficace d'utiliser Pellet directement et non Jena interfacé (plus performant)
 - l'exemple https://github.com/Complexible/pellet/blob/master/examples/src/main/java/org/mindswap/pellet/examples/BnodeQueryExample.java montre que Pellet et ses DLquerys sont bien plus adaptées pour requéter le OWL que Jena arq. Ici on voit clairement le probleme des Bnodes qui est résolut par pellet
+- For best Pellet performance minimize class atoms and maximize property atoms in rules
