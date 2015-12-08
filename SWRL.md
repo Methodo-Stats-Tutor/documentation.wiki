@@ -32,3 +32,10 @@ Premieres constatations :
 
 - pour automatiquement déduire que des instances sont uniques (dans protégé il faut faire edit>make all individuals distinct) ce qui rajoute l'information dans l'ontologie, via pellet il suffit d'ajouter l'option : 
   - PelletOptions.USE_UNIQUE_NAME_ASSUMPTION = true;
+
+
+# Constat 
+
+- il semble que les prédicats RDF, ne soient pas compris en tant qu'objectProperties Owl et donc : 
+  - je peux pas raisonner directement en transférant le model jena vers celui de pellet
+  - En fait non, ils sont compris en tant que data property CF https://groups.google.com/forum/#!topic/pellet-users/s2Uxp2kB2hI
