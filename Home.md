@@ -16,7 +16,7 @@ Elle peut référencer les ontologies externes, notamment dans les cas suivants 
 * ajout d'une difficulté à un concept provenant d'une ontologie externe
 * ???
 
-## Ontologies Externe
+## Ontologies Externes
 
 Protocole : 
 * Déposer l'ontolgie au format xml/Rdf dans le dossier /app/mst/ontologies/ext/
