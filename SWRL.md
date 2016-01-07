@@ -39,3 +39,8 @@ Premieres constatations :
 - il semble que les prédicats RDF, ne soient pas compris en tant qu'objectProperties Owl et donc : 
   - je peux pas raisonner directement en transférant le model jena vers celui de pellet
   - En fait non, ils sont compris en tant que data property CF https://groups.google.com/forum/#!topic/pellet-users/s2Uxp2kB2hI
+
+# Exemple de règles
+
+- Rule:  DifferentFrom (?exo1, ?exo2), hasNotFinished(?p, ?exo1), Student(?p), Exercice(?exo1), Exercice(?exo2), dependsOn(?exo2, ?exo1) -> nePasProposerExercise(?p, ?exo2)
+  - permet d'introiduire une dépendance d'exercice (non retenu, préféré la dépendance de notions)
