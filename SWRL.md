@@ -43,4 +43,6 @@ Premieres constatations :
 # Exemple de règles
 
 - Rule:  DifferentFrom (?exo1, ?exo2), hasNotFinished(?p, ?exo1), Student(?p), Exercice(?exo1), Exercice(?exo2), dependsOn(?exo2, ?exo1) -> nePasProposerExercise(?p, ?exo2)
-  - permet d'introiduire une dépendance d'exercice (non retenu, préféré la dépendance de notions)
+  - permet d'introduire une dépendance d'exercice (non retenu, préféré la dépendance de notions)
+- Rule: Student(?p), QcmTry(?qcmt), Qcm(?qcm), refersQcm(?qcmt, ?qcm), hasQcmTry(?p, ?qcmt), mark(?qcmt, ?m), lessThan(?m, 10) -> hasNotFinished(?p, ?qcm)
+  - en relation avec la dépendance d'exo
