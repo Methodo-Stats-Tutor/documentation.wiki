@@ -12,7 +12,7 @@
 
 ## Ouvrir l'ontologie
 
-* > File > Open... > <choisir le fichier /app/mstr/ontologies/int/mstr.owl>
+* > File > Open... > `<choisir le fichier /app/mstr/ontologies/int/mstr.owl>`
 
 ## Édition de l'arbre des connaissances MSTR
 
