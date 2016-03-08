@@ -22,3 +22,9 @@
 ![img rules](https://github.com/Methodo-Stats-Tutor/documentation/blob/master/protege_concept_mstr_comment.png)
 * Il est possible d'ajouter des label et des commentaires dans d'autres langues
 * Il est possible de constituer une hierarchie de concepts avec multi-héritage (graph), si besoin.
+
+## Sauvegarder l'ontologie
+
+* penser à sauvegarder un backup de l'ontologie
+* sauvegarder au format rdf.xml, avec pour nom mstr.owl
+
